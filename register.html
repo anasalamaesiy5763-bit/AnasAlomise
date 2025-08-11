@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+</head>
+<body style="background-color: green;">
+    
+    <center><h1>تسجيل جديد</h1></center>
+    <table border="1"  align="center" cellpadding="10" width="300"><tr align="center"><td>
+     <form action="/register" method="post">
+        <marquee scrollamount="10" behavior="accept"  >مرحبا بك في صفحة انشاء حساب جديد</marquee><br><br>
+
+         <label for="reg-email">البريد الإلكتروني:</label><br>
+    <input type="email" id="reg-email" name="email" required><br><br>
+    <label for="reg-password">كلمة المرور:</label><br>
+    <input type="password" id="reg-password" name="password" required><br><br>
+     <label for="reg-password2">إعادة إدخال كلمة المرور:</label><br>
+    <input type="password" id="reg-password2" name="password_confirm" required><br><br>
+     <label for="dob">تاريخ الميلاد:</label><br>
+    <input type="date" id="dob" name="dob" required><br><br>
+    <label for="avatar">رفع صورة:</label><br>
+    <input type="file" id="avatar" name="avatar" accept="image/*"><br><br>
+     <label>النوع:</label><br>
+    <input type="radio" id="male" name="gender" value="male" required> ذكر
+    <input type="radio" id="female" name="gender" value="female"> أنثى
+    <br><br>
+     <label for="country">الدولة:</label><br>
+    <select id="country" name="country" required>
+      <option value="" disabled selected>اختر الدولة</option>
+      <option value="ye">اليمن</option>
+      <option value="sa">السعودية</option>
+      <option value="eg">مصر</option>
+      <option value="ae">الإمارات</option>
+      <option value="jo">الأردن</option>
+      <option value="other">أخرى</option>
+    </select>
+    <br><br>
+    <button type="submit">إرسال</button>
+  </form>
+  
+<br><br>
+<a href="income.html" > لدي حساب مسبق  </a>
+
+     </form>
+     </td>
+  </tr>
+  </table>
+</body>
+</html>
